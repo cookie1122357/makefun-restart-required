@@ -5,7 +5,7 @@ Writes one brutally honest restart-required popup line to /output/entry.txt.
 
 import os
 
-ENTRY = "Restart required to install updates. Your 40 unsaved tabs will not survive. You have 10 minutes to pretend you will save them. You won\u2019t."
+ENTRY = "Update ready: restart now and lose all 40 unsaved tabs, or snooze 10 minutes and lose them later. Either way, that draft is gone."
 
 LIMIT = 199
 
